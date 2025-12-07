@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的書櫃 | Bookshelf</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 我的書櫃</h1>
+            <p class="subtitle">建立你的個人閱讀收藏</p>
+        </header>
+
+        <div class="add-book-section">
+            <h2>新增書籍</h2>
+            <form id="bookForm" class="book-form">
+                <div class="form-group">
+                    <label for="title">書名 <span class="required">*</span></label>
+                    <input type="text" id="title" name="title" required placeholder="輸入書名">
+                </div>
+
+                <div class="form-group">
+                    <label for="imageUrl">封面圖片 URL</label>
+                    <input type="url" id="imageUrl" name="imageUrl" placeholder="https://example.com/book-cover.jpg">
+                </div>
+
+                <div class="form-group">
+                    <label for="stars">星級評分</label>
+                    <div class="star-rating">
+                        <input type="radio" id="star5" name="stars" value="5">
+                        <label for="star5" class="star">⭐</label>
+                        <input type="radio" id="star4" name="stars" value="4">
+                        <label for="star4" class="star">⭐</label>
+                        <input type="radio" id="star3" name="stars" value="3" checked>
+                        <label for="star3" class="star">⭐</label>
+                        <input type="radio" id="star2" name="stars" value="2">
+                        <label for="star2" class="star">⭐</label>
+                        <input type="radio" id="star1" name="stars" value="1">
+                        <label for="star1" class="star">⭐</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comment">評論</label>
+                    <textarea id="comment" name="comment" rows="4" placeholder="寫下你的閱讀心得..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-add">新增到書架</button>
+            </form>
+        </div>
+
+        <div class="bookshelf-section">
+            <h2>我的書架</h2>
+            <div id="bookshelf" class="bookshelf">
+                <!-- Books will be dynamically added here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
